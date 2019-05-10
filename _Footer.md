@@ -1,1 +1,0 @@
-Here I try to put ideas on paper.
