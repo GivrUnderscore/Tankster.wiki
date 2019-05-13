@@ -1,6 +1,7 @@
 Two kinds of health :
 
 **Life**
+
 "Normal" life system with lifepoint, maybe around 100, and modified by objets maybe.
 
 **Shield**
