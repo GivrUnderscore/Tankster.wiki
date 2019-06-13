@@ -1,0 +1,1 @@
+*For now weapon doesn't rotate at detection before being at range and shoot, but just rotate when he's able to shoot
